@@ -4,3 +4,4 @@
 - 2026-08-11: add events for tracking
 - 2026-08-12: fix royalty calculation
 - 2026-08-14: bump dependency versions
+- 2026-08-15: add security notes
