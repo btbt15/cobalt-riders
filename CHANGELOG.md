@@ -7,3 +7,4 @@
 - 2026-08-15: add security notes
 - 2026-08-15: update README with setup instructions
 - 2026-08-18: document deployment steps
+- 2026-08-18: clean up unused imports
